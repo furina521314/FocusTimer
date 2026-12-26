@@ -26,3 +26,12 @@ targets:
         CODE_SIGN_STYLE: Manual
         CODE_SIGNING_ALLOWED: NO
         CODE_SIGN_IDENTITY: ""
+schemes:
+  FocusTimer:
+    build:
+      targets:
+        FocusTimer: all
+    run:
+      config: Debug
+    archive:
+      config: Release
