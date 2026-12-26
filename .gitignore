@@ -1,0 +1,8 @@
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+Payload/
+*.ipa
+FocusTimer/Assets.xcassets/AppIcon.appiconset/icon-1024.png
